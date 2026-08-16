@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una declaración de amor sincera y especial para Carol — desde lo más profundo de mi corazón.">
+  <title>Para ti, Carol ❤️</title>
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- Falling Flowers Background                   -->
+  <!-- ============================================ -->
+  <div class="flowers-container" id="flowers" aria-hidden="true"></div>
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-container" id="hearts" aria-hidden="true"></div>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Hero — Opening                      -->
+  <!-- ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Decorative Blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-emoji" aria-hidden="true">🌹</div>
+
+      <h1 class="hero-title fade-in">
+        Hola, <span class="highlight">Carol...</span><br>
+        Tengo algo muy importante que decirte
+      </h1>
+
+      <p class="hero-subtitle fade-in stagger-2">
+        Estas palabras las he guardado en mi corazón durante mucho tiempo, y hoy quiero que las escuches... 💕
+      </p>
+
+      <button class="hero-cta fade-in stagger-3" onclick="scrollToSection('feelings')" aria-label="Descubre lo que siento">
+        Descubre lo que siento
+        <span class="arrow" aria-hidden="true">↓</span>
+      </button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Lo que siento — Feelings Cards      -->
+  <!-- ============================================ -->
+  <section class="qualities" id="feelings">
+    <div class="section-header fade-in">
+      <span class="section-label">Lo que siento por ti</span>
+      <h2 class="section-title">Cada día me enamoro más de ti</h2>
+      <p class="section-subtitle">Carol, hay tantas razones por las que te quiero...</p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Card 1: Tu Sonrisa -->
+      <article class="quality-card fade-in-scale stagger-1">
+        <div class="card-icon" aria-hidden="true">😊</div>
+        <h3 class="card-title">Tu Sonrisa</h3>
+        <p class="card-text">
+          Cada vez que sonríes, mi mundo entero se ilumina, Carol. 
+          Tu sonrisa es la cosa más hermosa que he visto en mi vida, 
+          y haría cualquier cosa solo por verte feliz.
+        </p>
+        <div class="card-flower" aria-hidden="true">🌸</div>
+      </article>
+
+      <!-- Card 2: Tu Corazón -->
+      <article class="quality-card fade-in-scale stagger-2">
+        <div class="card-icon" aria-hidden="true">💖</div>
+        <h3 class="card-title">Tu Corazón</h3>
+        <p class="card-text">
+          Eres la persona más noble y hermosa que conozco. 
+          Tu forma de ser, tu bondad, tu ternura... 
+          todo en ti me hace querer ser una mejor persona cada día.
+        </p>
+        <div class="card-flower" aria-hidden="true">🌷</div>
+      </article>
+
+      <!-- Card 3: Tu Presencia -->
+      <article class="quality-card fade-in-scale stagger-3">
+        <div class="card-icon" aria-hidden="true">✨</div>
+        <h3 class="card-title">Tu Presencia</h3>
+        <p class="card-text">
+          Cuando estoy contigo, el tiempo se detiene y todo tiene sentido. 
+          Eres mi paz, mi alegría y la razón de mis mejores días. 
+          Contigo soy completamente feliz.
+        </p>
+        <div class="card-flower" aria-hidden="true">🌺</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Gallery - Fotos de Carol            -->
+  <!-- ============================================ -->
+  <section class="gallery" id="gallery">
+    <div class="section-header fade-in">
+      <span class="section-label">Así de hermosa eres</span>
+      <h2 class="section-title">La mujer más bella del mundo</h2>
+      <p class="section-subtitle">Cada vez que te veo, me enamoro un poco más 🌹</p>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Photo 1 - Carol -->
+      <div class="gallery-item fade-in-scale stagger-1" onclick="openLightbox(this)">
+        <img src="images/carol1.png" alt="Carol, hermosa con esa sonrisa que me enamora" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Tu sonrisa me enamora 🌹</span>
+        </div>
+      </div>
+
+      <!-- Photo 2 - Carol -->
+      <div class="gallery-item fade-in-scale stagger-2" onclick="openLightbox(this)">
+        <img src="images/carol2.png" alt="Carol, radiante y preciosa" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Eres preciosa, Carol 💕</span>
+        </div>
+      </div>
+
+      <!-- Photo 3 - Carol -->
+      <div class="gallery-item fade-in-scale stagger-3" onclick="openLightbox(this)">
+        <img src="images/carol3.png" alt="Carol, la mujer que amo" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Mi persona favorita 🌷</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Love Declaration                    -->
+  <!-- ============================================ -->
+  <section class="invitation" id="declaration">
+    <div class="invitation-glow" aria-hidden="true"></div>
+    
+    <div class="invitation-content fade-in">
+      <div class="invitation-icon" aria-hidden="true">💝</div>
+      
+      <h2 class="invitation-title">Mi Declaración de Amor</h2>
+      
+      <p class="invitation-text">
+        Carol, quiero ser sincero contigo desde lo más profundo de mi corazón...
+        <br><br>
+        Desde que te conocí, mi vida cambió por completo. Tú llegaste a iluminar mis días más oscuros, a llenar de <span class="emphasis">alegría</span> cada momento, y a enseñarme lo que es querer de verdad.
+        <br><br>
+        No es solo que me gustes, Carol... es que te <span class="emphasis">admiro</span>, te <span class="emphasis">respeto</span>, y te <span class="emphasis">quiero</span> con cada latido de mi corazón.
+        <br><br>
+        Cada mañana agradezco que existas en mi vida. Tú eres mi primer pensamiento al despertar y el último antes de dormir. Eres la razón por la que creo en el amor verdadero.
+        <br><br>
+        No quiero imaginar mi vida sin ti, porque <span class="emphasis">tú eres lo mejor que me ha pasado</span>. 🌹
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Sincere Promise                     -->
+  <!-- ============================================ -->
+  <section class="message" id="message">
+    <!-- Floating decorative elements -->
+    <span class="floating-heart" style="left: 5%; top: 20%; animation-duration: 6s; font-size: 1.2rem;" aria-hidden="true">🌸</span>
+    <span class="floating-heart" style="left: 15%; top: 60%; animation-duration: 8s; animation-delay: 1s; font-size: 1rem;" aria-hidden="true">🌷</span>
+    <span class="floating-heart" style="left: 80%; top: 30%; animation-duration: 7s; animation-delay: 2s; font-size: 1.4rem;" aria-hidden="true">🌹</span>
+    <span class="floating-heart" style="left: 90%; top: 70%; animation-duration: 9s; animation-delay: 0.5s; font-size: 1.1rem;" aria-hidden="true">💐</span>
+    <span class="floating-heart" style="left: 50%; top: 80%; animation-duration: 7.5s; animation-delay: 3s; font-size: 1.3rem;" aria-hidden="true">🌺</span>
+    <span class="floating-heart" style="left: 35%; top: 15%; animation-duration: 6.5s; animation-delay: 1.5s; font-size: 0.9rem;" aria-hidden="true">💮</span>
+
+    <div class="message-content fade-in">
+      <div class="message-icon" aria-hidden="true">💕</div>
+
+      <p class="message-text">
+        Quiero que sepas que mi amor por ti es <span class="emphasis">sincero</span>, 
+        <span class="emphasis">puro</span> y <span class="emphasis">verdadero</span>.
+        <br><br>
+        Te prometo respetarte, cuidarte, hacerte reír y estar a tu lado en los buenos y malos momentos.
+        <br><br>
+        Quiero ser tu refugio, tu compañero, tu mejor amigo y la persona que te haga sentir la mujer más especial del mundo... 
+        porque para mí, <span class="emphasis">Carol</span>, eso es exactamente lo que eres.
+        <br><br>
+        Mi corazón es tuyo, completamente tuyo. 🌹
+      </p>
+
+      <p class="message-signature">
+        — Con todo mi amor, sinceramente y para siempre 💝
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: THE BIG QUESTION                    -->
+  <!-- ============================================ -->
+  <section class="response-section" id="response">
+    <!-- Decorative roses frame -->
+    <div class="roses-frame" aria-hidden="true">
+      <span class="rose-corner rose-tl">🌹</span>
+      <span class="rose-corner rose-tr">🌹</span>
+      <span class="rose-corner rose-bl">🌹</span>
+      <span class="rose-corner rose-br">🌹</span>
+      <span class="rose-side rose-top-1">🌸</span>
+      <span class="rose-side rose-top-2">🌷</span>
+      <span class="rose-side rose-bottom-1">🌸</span>
+      <span class="rose-side rose-bottom-2">🌷</span>
+      <span class="rose-side rose-left-1">🌺</span>
+      <span class="rose-side rose-right-1">🌺</span>
+    </div>
+
+    <div class="response-content fade-in">
+      <div class="question-flowers" aria-hidden="true">
+        <span>🌹</span><span>🌸</span><span>🌷</span><span>🌺</span><span>🌹</span>
+      </div>
+
+      <h2 class="response-title">Carol...</h2>
+      <p class="big-question">¿Te gustaría ser mi enamorada?</p>
+      <p class="response-subtitle">Esta pregunta la hago con todo mi corazón, con sinceridad y con la ilusión más grande del mundo 💝</p>
+      
+      <div class="response-buttons" id="response-buttons">
+        <button class="response-btn btn-yes" id="btn-yes" onclick="handleResponse('yes')">
+          <span class="btn-emoji">💝</span>
+          <span class="btn-text">
+            <span class="btn-main">¡Sí, acepto! 🌹</span>
+            <span class="btn-sub">Quiero ser tu enamorada</span>
+          </span>
+          <span class="btn-flowers" aria-hidden="true">
+            <span>🌸</span><span>🌷</span><span>🌺</span>
+          </span>
+        </button>
+        <button class="response-btn btn-think" id="btn-think" onclick="handleResponse('think')">
+          <span class="btn-emoji">🤔</span>
+          <span class="btn-text">
+            <span class="btn-main">Déjame pensarlo</span>
+            <span class="btn-sub">Necesito un poco de tiempo</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Response Messages (hidden by default) -->
+      <div class="response-message" id="response-yes" style="display: none;">
+        <div class="response-emoji">💕🌹💕</div>
+        <h3 class="response-message-title">¡Carol, me haces la persona más feliz del mundo!</h3>
+        <p>
+          No tengo palabras para describir lo que siento en este momento... 
+          <br><br>
+          Te prometo que voy a hacer todo lo posible para hacerte feliz cada día. 
+          Voy a cuidar tu corazón como el tesoro más valioso del mundo. 
+          <br><br>
+          Gracias por confiar en mí, por creer en nosotros, y por regalarme la oportunidad de amarte. 
+          <br><br>
+          <strong>Te amo, Carol</strong> 🌹💕🌹
+        </p>
+      </div>
+      
+      <div class="response-message" id="response-think" style="display: none;">
+        <div class="response-emoji">🌹💕</div>
+        <h3 class="response-message-title">Tómate todo el tiempo que necesites, Carol</h3>
+        <p>
+          Mis sentimientos por ti son sinceros y no van a cambiar. 
+          <br><br>
+          No importa cuánto tiempo tardes, aquí estaré esperándote con el mismo amor de siempre. 
+          Porque lo que siento por ti es real y vale la pena esperar.
+          <br><br>
+          <strong>Te quiero, Carol</strong>, hoy y siempre 🌹
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER                                       -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <p class="footer-text">
+      Hecho con mucho <span class="footer-heart" aria-hidden="true">❤️</span> amor para la mujer más especial del mundo
+    </p>
+    <p class="footer-sub">2025 · Una declaración de amor sincera para Carol 🌹</p>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- Lightbox Modal                               -->
+  <!-- ============================================ -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()" role="dialog" aria-label="Visor de imagen">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar visor">✕</button>
+    <img id="lightbox-img" src="" alt="Imagen ampliada de Carol">
+  </div>
+
+  <!-- ============================================ -->
+  <!-- Celebration Overlay (hidden by default)      -->
+  <!-- ============================================ -->
+  <div class="celebration-overlay" id="celebration-overlay" style="display: none;">
+    <div class="celebration-text-container">
+      <p class="celebration-text">¡Te amo, Carol! 💕</p>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- JavaScript                                   -->
+  <!-- ============================================ -->
+  <script>
+    // ---- Intersection Observer for Fade-in Animations ----
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -80px 0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      // Observe all animated elements
+      const animatedElements = document.querySelectorAll(
+        '.fade-in, .fade-in-left, .fade-in-right, .fade-in-scale'
+      );
+      animatedElements.forEach(el => observer.observe(el));
+
+      // ---- Generate Falling Flowers ----
+      createFallingFlowers();
+
+      // ---- Generate Floating Hearts ----
+      createFloatingHearts();
+    });
+
+    // ---- Smooth Scroll to Section ----
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // ---- Lightbox Functions ----
+    function openLightbox(element) {
+      const img = element.querySelector('img');
+      if (!img) return;
+
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const lightbox = document.getElementById('lightbox');
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Close lightbox with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // ---- Response Handler ----
+    function handleResponse(type) {
+      // Hide buttons with animation
+      const buttonsContainer = document.getElementById('response-buttons');
+      buttonsContainer.style.opacity = '0';
+      buttonsContainer.style.transform = 'translateY(20px)';
+      
+      setTimeout(() => {
+        buttonsContainer.style.display = 'none';
+        
+        // Show appropriate message
+        const messageEl = document.getElementById(`response-${type}`);
+        messageEl.style.display = 'block';
+        messageEl.classList.add('response-animate');
+        
+        // Add flower celebration for "yes"
+        if (type === 'yes') {
+          createMassiveFlowerCelebration();
+          showCelebrationOverlay();
+        }
+      }, 400);
+    }
+
+    // ---- Massive Flower Celebration ----
+    function createMassiveFlowerCelebration() {
+      const flowers = ['🌹', '🌸', '🌷', '🌺', '💐', '🌻', '💮', '💕', '❤️', '💝', '💖', '🌼'];
+      const container = document.getElementById('response');
+      
+      // Create 80 flower particles
+      for (let i = 0; i < 80; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('celebration-particle');
+        particle.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.animationDelay = Math.random() * 3 + 's';
+        particle.style.animationDuration = (Math.random() * 3 + 3) + 's';
+        particle.style.fontSize = (Math.random() * 1.5 + 1) + 'rem';
+        container.appendChild(particle);
+        
+        setTimeout(() => particle.remove(), 6000);
+      }
+
+      // Second wave
+      setTimeout(() => {
+        for (let i = 0; i < 50; i++) {
+          const particle = document.createElement('div');
+          particle.classList.add('celebration-particle');
+          particle.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+          particle.style.left = Math.random() * 100 + '%';
+          particle.style.animationDelay = Math.random() * 2 + 's';
+          particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+          particle.style.fontSize = (Math.random() * 1.5 + 1.2) + 'rem';
+          container.appendChild(particle);
+          
+          setTimeout(() => particle.remove(), 6000);
+        }
+      }, 2000);
+    }
+
+    // ---- Celebration Overlay ----
+    function showCelebrationOverlay() {
+      const overlay = document.getElementById('celebration-overlay');
+      overlay.style.display = 'flex';
+      
+      setTimeout(() => {
+        overlay.style.opacity = '0';
+        overlay.style.transition = 'opacity 2s ease-out';
+        setTimeout(() => {
+          overlay.style.display = 'none';
+          overlay.style.opacity = '1';
+          overlay.style.transition = '';
+        }, 2000);
+      }, 4000);
+    }
+
+    // ---- Falling Flowers Generator ----
+    function createFallingFlowers() {
+      const container = document.getElementById('flowers');
+      const flowerTypes = ['🌸', '🌷', '🌹', '🌺', '💮', '🌼', '🌻'];
+
+      for (let i = 0; i < 20; i++) {
+        const flower = document.createElement('div');
+        flower.classList.add('falling-flower');
+        flower.textContent = flowerTypes[Math.floor(Math.random() * flowerTypes.length)];
+
+        const left = Math.random() * 100;
+        const duration = Math.random() * 12 + 10;
+        const delay = Math.random() * 15;
+        const size = Math.random() * 1.2 + 0.8;
+
+        flower.style.cssText = `
+          left: ${left}%;
+          font-size: ${size}rem;
+          animation-duration: ${duration}s;
+          animation-delay: -${delay}s;
+          opacity: ${Math.random() * 0.3 + 0.1};
+        `;
+
+        container.appendChild(flower);
+      }
+    }
+
+    // ---- Floating Hearts Generator ----
+    function createFloatingHearts() {
+      const container = document.getElementById('hearts');
+      const heartTypes = ['💕', '❤️', '💖', '💗', '💝'];
+
+      for (let i = 0; i < 12; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('floating-heart-bg');
+        heart.textContent = heartTypes[Math.floor(Math.random() * heartTypes.length)];
+
+        const left = Math.random() * 100;
+        const duration = Math.random() * 16 + 14;
+        const delay = Math.random() * 10;
+        const size = Math.random() * 0.8 + 0.5;
+
+        heart.style.cssText = `
+          left: ${left}%;
+          font-size: ${size}rem;
+          animation-duration: ${duration}s;
+          animation-delay: -${delay}s;
+          opacity: ${Math.random() * 0.15 + 0.05};
+        `;
+
+        container.appendChild(heart);
+      }
+    }
+
+    // ---- Parallax-like effect on Hero blobs ----
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const hero = document.querySelector('.hero');
+
+      if (scrollY < window.innerHeight) {
+        const blobs = hero.querySelectorAll('.blob');
+        blobs.forEach((blob, index) => {
+          const speed = (index + 1) * 0.05;
+          blob.style.transform = `translateY(${scrollY * speed}px)`;
+        });
+      }
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
